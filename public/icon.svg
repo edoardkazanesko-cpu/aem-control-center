@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="100" fill="#000000"/>
+  <circle cx="256" cy="200" r="120" fill="#2563EB" opacity="0.9"/>
+  <path d="M256 480 C160 370 100 330 100 200 A156 156 0 0 1 412 200 C412 330 352 370 256 480Z" fill="#2563EB" opacity="0.85"/>
+  <circle cx="256" cy="200" r="55" fill="#FFFFFF" opacity="0.95"/>
+  <text x="256" y="370" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="72" fill="#F97316" letter-spacing="4">AEM</text>
+</svg>
